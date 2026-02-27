@@ -5,7 +5,11 @@ import java.util.Date;
 import java.util.Random;
 
 import org.ch25.util.Imprimible;
-
+/**
+ * La clase CuentaCliente es la clase base para las cuentas del banco.
+ * @author alumno
+ * @version 1.1
+ */
 public abstract class CuentaCliente implements Imprimible{
 	//Los números de cuenta del banco iniciarán después de 1000
 	private static int consecutivo=1000; 
@@ -19,6 +23,13 @@ public abstract class CuentaCliente implements Imprimible{
 		this.nombreCliente = nombreCliente;
 	}
 
+	/**
+	 * Constructor para crear una cuenta del banco.
+	 * @param saldo {double} Saldo inicial de la cuenta.
+	 * @param numeroCliente {String} Número del cliente.
+	 * @param fechaApertura {Date} Fecha de apertura de la cuenta.
+	 * @param nombreCliente {String} Nombre del cliente.
+	 */
 	public CuentaCliente(double saldo, String numeroCliente, Date fechaApertura,
 						 String nombreCliente) {
 	    this.saldo = saldo;
@@ -50,7 +61,10 @@ public abstract class CuentaCliente implements Imprimible{
 	public int getNumeroCuenta() {
 		return numeroCuenta;
 	}//getNumeroCuenta
-
+/**
+	 * Obtiene el número del cliente.
+	 * @return {String} Número del cliente.
+	 */
 	public String getNumeroCliente() {
 		return numeroCliente;
 	}//getNumeroCliente
